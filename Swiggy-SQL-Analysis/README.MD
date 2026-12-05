@@ -106,7 +106,7 @@ The project uses a Star Schema consisting of:
 ![Monthly Revenue](screenshots/Monthly_Total%20Revenue.png)
 
 ### 3. Top 10 Cities
-![Top 10 Cities](screenshots/Top%2010%20Cities%20.png)
+![Top 10 Cities](screenshots/Top%2010_Cities%20.png)
 
 ### 4. Top 10 Restaurants
 ![Top 10 Restaurants](screenshots/Top%2010%20Restaurants.png)
