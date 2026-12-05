@@ -97,9 +97,31 @@ The project uses a Star Schema consisting of:
 - Data Cleaning
 - Dimensional Modelling
 
+## 📸 Project Analysis & SQL Results
+
+### 1. Monthly Order Analysis
+![Monthly Orders](screenshots/monthly_orders_analysis.png)
+
+### 2. Monthly Revenue Analysis
+![Monthly Revenue](screenshots/Monthly_Total%20Revenue.png)
+
+### 3. Top 10 Cities
+![Top 10 Cities](screenshots/Top%2010%20Cities%20.png)
+
+### 4. Top 10 Restaurants
+![Top 10 Restaurants](screenshots/Top%2010%20Restaurants.png)
+
+### 5. Most Ordered Dishes
+![Most Ordered Dishes](screenshots/Most%20Ordered%20Dishes.png)
+
+### 6. Rating Analysis
+![Rating Analysis](screenshots/Rating%20Analysis.png)
+
 ## 👨‍💻 Author
 
 Elister Anthony
 
 **Project:** Swiggy Sales Analysis  
 **Database:** PostgreSQL
+
+
